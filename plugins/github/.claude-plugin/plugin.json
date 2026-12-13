@@ -1,0 +1,19 @@
+{
+  "name": "github",
+  "description": "GitHub's official MCP server. Manage repositories, issues, pull requests, code search, and the GitHub API directly from Claude Code.",
+  "author": {
+    "name": "GitHub"
+  },
+  "homepage": "https://github.com/github/github-mcp-server",
+  "version": "0.1.0",
+  "privacyPolicyUrl": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+  "userConfig": {
+    "github_token": {
+      "type": "string",
+      "title": "GitHub personal access token",
+      "description": "Bearer token used for the GitHub MCP server. Create one at https://github.com/settings/tokens. Classic tokens: grant repo and read:org (add read:user for profile data). Fine-grained tokens: grant only the repositories and permissions you need.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

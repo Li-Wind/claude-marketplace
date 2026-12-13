@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "li-wind-marketplace",
+  "description": "A Claude Code plugin marketplace maintained by Li-Wind.",
+  "owner": {
+    "name": "Li-Wind",
+    "url": "https://github.com/Li-Wind"
+  },
+  "plugins": [
+    {
+      "name": "github",
+      "source": "./plugins/github",
+      "description": "GitHub's official MCP server. Manage repositories, issues, pull requests, code search, and the GitHub API directly from Claude Code.",
+      "author": {
+        "name": "GitHub"
+      },
+      "category": "development",
+      "homepage": "https://github.com/github/github-mcp-server"
+    }
+  ]
+}
